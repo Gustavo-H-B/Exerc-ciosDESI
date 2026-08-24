@@ -4,61 +4,109 @@
 }
 
 body {
-    background-color: rgb(104, 104, 104);
+    background-color: rgb(44, 44, 44);
     display: flex;
     flex-wrap: wrap;
+    flex-direction: column;
     justify-content: center;
     justify-items: center;
-    gap: 15px;
+    align-items: center;
+    gap: 50px;
 }
 
 section {
     border-radius: 30px;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 30px;
+    align-items: stretch;
+    gap: 50px;
+    max-width: 1500px;
 }
 
 img {
-    border-radius: 30px;
-    height: 500px;
-    width: 350px;
+    border-radius: 15px;
+    height: 350px;
+    width: 100%;
+    object-fit: fill;
+}
+
+.cebolinha, .bob {
+    height: auto;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
 }
 
 .cebolinha {
-    height: 650px;
-    width: 450px;
-    background-color: rgb(32, 32, 32);
     border: 5px solid green;
-    border-radius: 20px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-.salsicha {
-    height: 650px;
-    width: 450px;
-    background-color: rgb(32, 32, 32);
-    border: 5px solid red;
-    border-radius: 20px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    background-color: rgb(112, 143, 112);
 }
 
 .bob {
-    height: 650px;
-    width: 450px;
-    background-color: rgb(32, 32, 32);
     border: 5px solid yellow;
+    background-color: rgb(143, 143, 112);
+}
+
+.salsicha {
+    height: auto;
+    background-color: rgb(143, 114, 114);
+    border: 5px solid red;
     border-radius: 20px;
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+
+    transform: scale(1.10);
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
 }
 
 p {
     text-align: center;
     color: red;
+    padding: 10px;
+}
+
+li {
+    color: purple;
+}
+
+button {
+    color: goldenrod;
+    border-color: white;
+    background-color: black;
+    border-radius: 10px;
+    padding: 3px;
+    cursor: pointer;
+    position: relative;
+}
+
+button:hover{
+    color: mediumaquamarine;
+    background-color: white;
+    border-color: black;
+}
+
+h1 {
+    color: red;
+}
+
+.meme {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 675px;
+    height: auto;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+button:hover .meme{
+    display: block;
 }
